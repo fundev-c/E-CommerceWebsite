@@ -1,0 +1,24 @@
+{
+  "name": "e-commerce-website",
+  "version": "1.0.0",
+  "description": "A mobile responsive sample of E-Commerce Website using HTML, CSS, JavaScript and API's",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fundev-c/E-CommerceWebsite.git"
+  },
+  "keywords": [
+    "ecommerce",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
